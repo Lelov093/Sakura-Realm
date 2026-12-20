@@ -2,6 +2,8 @@
 
 **WHEN STARS FALL INTO BLOOM** · 千年樱境 · Godot 4.7.2 · Forward+ · GDScript
 
+[![春日绮梦 · 蓝色花径通向盛开的千年古樱 / A path through blue flowers leads to the ancient cherry tree in full bloom](images/spring.webp)](images/spring.webp)
+
 | 我想做什么 | 从这里开始 |
 | --- | --- |
 | 直接看风景 | 导入 [project.godot](project.godot)，按 **F5** 运行，进入游戏后按 **F9** 观星、**F10** 看湖中倒影 |
@@ -70,6 +72,31 @@ Test-Path -LiteralPath $env:GODOT_EXE -PathType Leaf
 <a id="features"></a>
 ## 场景与功能
 
+以下画面均在本工程中以原生 4K 采集，缩小后以 WebP 展示。点击图片可放大查看，游戏内按图注中的快捷键可前往相应机位。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="images/meadow.webp"><img src="images/meadow.webp" alt="春风拂樱 · 一片粉色樱花瓣落在蓝花上 / A pink cherry petal rests on a blue flower"></a><br>
+      <strong>春风拂樱</strong> · <kbd>F3</kbd>
+    </td>
+    <td width="50%" align="center">
+      <a href="images/shrine.webp"><img src="images/shrine.webp" alt="朱樱铃社 · 古樱树下的朱红木构、青瓦与灯笼 / A vermilion shrine with a tiled roof and lanterns beneath the cherry tree"></a><br>
+      <strong>朱樱铃社</strong> · <kbd>F4</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="images/reflection.webp"><img src="images/reflection.webp" alt="湖光映樱 · 夕霞中的古樱与湖面倒影 / The cherry tree and its reflection at sunset"></a><br>
+      <strong>湖光映樱</strong> · <kbd>F6</kbd>
+    </td>
+    <td width="50%" align="center">
+      <a href="images/starfall.webp"><img src="images/starfall.webp" alt="星照千樱 · 彩色彗星穿过极光，照亮夜樱 / Comets cross the aurora and light up the cherry blossoms"></a><br>
+      <strong>星照千樱</strong> · <kbd>F9</kbd>
+    </td>
+  </tr>
+</table>
+
 | 景观 | 可以观察的细节 |
 | --- | --- |
 | 千年古樱 | 从花丘远望树冠，再走到树下看树皮的沟壑、交错的枝干和透过花簇的碎光 |
@@ -78,6 +105,10 @@ Test-Path -LiteralPath $env:GODOT_EXE -PathType Leaf
 | 湖光映樱 | 从湖畔看古樱的实时倒影，在水边观察花瓣触水时的涟漪，或飞往花待渡近看亭台 |
 | 朝暮流转 | 观察不同太阳高度下的天空色彩、山间雾气、树影和水面反光 |
 | 星照千樱 | 在极光下看彗星与流星雨掠过，彗尾散开后逐渐显出银河。可从花丘、湖畔或当前位置观看 |
+
+[![星河映湖 · 银河、极光和夜樱倒映在湖中 / The Milky Way, aurora and flowering cherry tree reflected in the lake](images/galaxy.webp)](images/galaxy.webp)
+
+**星河映湖** · <kbd>F10</kbd>　从湖畔观星，约 10 秒后可以看到银河在水中展开。
 
 <a id="controls"></a>
 ## 漫游指南
